@@ -1,0 +1,57 @@
+name: Build and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check
+      - run: pnpm build
+      - run: pnpm test
+      - id: pages
+        uses: actions/configure-pages@v6
+        if: github.ref == 'refs/heads/main'
+      # Without a custom domain, Pages serves the site from /<repo>/. base_path is
+      # empty once a custom domain is set in the repo's Pages settings.
+      - name: Prefix links for the github.io address
+        if: steps.pages.outputs.base_path != ''
+        env:
+          BASE: ${{ steps.pages.outputs.base_path }}
+        run: find dist \( -name '*.html' -o -name '*.css' \) -exec sed -i -E "s#((href|src|poster)=\"|url\(|url=)/#\1${BASE}/#g" {} +
+      - uses: actions/upload-pages-artifact@v5
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

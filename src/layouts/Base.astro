@@ -1,0 +1,72 @@
+---
+import '@fontsource-variable/literata';
+import '../styles/global.css';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../lib/site';
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+}
+const { title, description, image } = Astro.props;
+const fullTitle = title ? `${title} — ${SITE_TITLE}` : SITE_TITLE;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+
+const nav = [
+  ['/about/', 'About'],
+  ['/personal/', 'Personal notes'],
+  ['/professional/', 'Professional notes'],
+  ['/shared-files/', 'Shared files'],
+  ['/curriculum-vitae/', 'Curriculum vitae'],
+];
+---
+
+<!doctype html>
+<html lang="en-NZ">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" type="application/rss+xml" title={SITE_TITLE} href="/rss.xml" />
+    <meta property="og:title" content={title ?? SITE_TITLE} />
+    <meta property="og:site_name" content={SITE_TITLE} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="website" />
+    {description && <meta property="og:description" content={description} />}
+    {image && <meta property="og:image" content={new URL(image, Astro.site).href} />}
+  </head>
+  <body class="bg-paper font-serif text-ink">
+    <div class="mx-auto flex min-h-screen max-w-3xl flex-col px-5 sm:px-8">
+      <header class="border-b border-rule pt-10 pb-5">
+        <a href="/" class="text-2xl font-semibold">{SITE_TITLE}</a>
+        <p class="text-muted italic">{SITE_DESCRIPTION}</p>
+        <nav aria-label="Main" class="mt-5 flex flex-wrap gap-x-6 gap-y-1">
+          {
+            nav.map(([href, label]) => (
+              <a
+                href={href}
+                class:list={[
+                  'py-1 text-link underline-offset-4 hover:underline',
+                  Astro.url.pathname.startsWith(href) && 'underline',
+                ]}
+                aria-current={Astro.url.pathname === href ? 'page' : undefined}
+              >
+                {label}
+              </a>
+            ))
+          }
+        </nav>
+      </header>
+      <main class="flex-1 py-10"><slot /></main>
+      <footer class="flex flex-wrap gap-x-6 gap-y-1 border-t border-rule py-6 text-muted">
+        <a class="hover:underline" href="mailto:lakeland@acm.org">Email</a>
+        <a class="hover:underline" href="https://www.linkedin.com/in/corrinlakeland">LinkedIn</a>
+        <a class="hover:underline" href="https://www.facebook.com/706159071">Facebook</a>
+        <a class="hover:underline" href="/rss.xml">RSS</a>
+      </footer>
+    </div>
+  </body>
+</html>

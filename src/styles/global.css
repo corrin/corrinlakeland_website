@@ -1,0 +1,58 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-serif: "Literata Variable", Georgia, serif;
+  --color-paper: #fdfdfb;
+  --color-ink: #24261f;
+  --color-muted: #66695c;
+  --color-rule: #dcddd2;
+  --color-link: #5a6320;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-paper: #191b16;
+    --color-ink: #e4e5dc;
+    --color-muted: #a2a596;
+    --color-rule: #3a3d32;
+    --color-link: #c3cc86;
+  }
+}
+
+@layer base {
+  :root {
+    color-scheme: light dark;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-link);
+    outline-offset: 3px;
+  }
+}
+
+@utility prose-site {
+  --tw-prose-body: var(--color-ink);
+  --tw-prose-headings: var(--color-ink);
+  --tw-prose-links: var(--color-link);
+  --tw-prose-bold: var(--color-ink);
+  --tw-prose-bullets: var(--color-muted);
+  --tw-prose-counters: var(--color-muted);
+  --tw-prose-captions: var(--color-muted);
+  --tw-prose-quotes: var(--color-ink);
+  --tw-prose-quote-borders: var(--color-rule);
+  --tw-prose-code: var(--color-ink);
+  --tw-prose-hr: var(--color-rule);
+  overflow-wrap: break-word;
+}
+
+/* Charts are transparent PNGs drawn in dark text. */
+.prose img {
+  background: white;
+}
+
+.prose figure img {
+  margin-block: 0;
+}
+.prose figure > p {
+  margin-block: 0;
+}
