@@ -1,10 +1,10 @@
 ---
 import Note from '../components/Note.astro';
 import NotesLayout from '../components/NotesLayout.astro';
-import { getNotes, type Section } from '../lib/site';
+import { getNotes, SECTION_NAMES, type Section } from '../lib/site';
 
 export async function getStaticPaths() {
-  const lists = await Promise.all((['personal', 'professional'] as Section[]).map((section) => getNotes(section)));
+  const lists = await Promise.all(SECTION_NAMES.map((section) => getNotes(section)));
   return lists.flatMap((notes) =>
     notes.map((note, i) => ({ params: { note: note.id }, props: { note, newer: notes[i - 1], older: notes[i + 1] } })),
   );

@@ -28,6 +28,7 @@ GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
 - **Share a file:** put it in `public/s/`, then link to `/s/<name>` from
   `src/content/pages/shared-files.md`.
 - **Several notes on one day** need a time to stay in order: `date: 2026-12-22T13:00:00Z`.
+- Notes sidebar: the intro and page size for each section are in `SECTIONS` in `src/lib/site.ts`; the archive list builds itself.
 - Menu, header and footer are in `src/layouts/Base.astro`; colours and font are in
   `src/styles/global.css`.
 - Everything here is public, drafts included. Don't commit anything private.

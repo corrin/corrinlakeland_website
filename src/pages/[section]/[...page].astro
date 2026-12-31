@@ -1,0 +1,15 @@
+---
+import type { GetStaticPaths } from 'astro';
+import NotesPage from '../../components/NotesPage.astro';
+import { getNotes, SECTION_NAMES, SECTIONS } from '../../lib/site';
+
+export const getStaticPaths = (async ({ paginate }) => {
+  const lists = SECTION_NAMES.map(async (section) =>
+    paginate(await getNotes(section), { params: { section }, props: { section }, pageSize: SECTIONS[section].pageSize }),
+  );
+  return (await Promise.all(lists)).flat();
+}) satisfies GetStaticPaths;
+const { page, section } = Astro.props;
+---
+
+<NotesPage section={section} notes={page.data} newer={page.url.prev} older={page.url.next} />
