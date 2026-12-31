@@ -1,6 +1,6 @@
 ---
 title: "Making brandy"
-date: 2016-11-28
+date: 2016-11-28T13:00:00Z
 image: ./still-alcohol.webp
 ---
 

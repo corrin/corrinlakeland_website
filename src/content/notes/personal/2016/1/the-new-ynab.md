@@ -3,7 +3,7 @@ title: "The new YNAB"
 date: 2016-01-18
 ---
 
-I have been using You Need A Budget (YNAB, www.youneedabudget.com) to sort out personal budgeting. It is amazing and I would highly recommend it. I've even written a post about it before: [You Need A Budget](/personal/2013/9/you-need-a-budget/)
+I have been using You Need A Budget (YNAB, www.youneedabudget.com) to sort out personal budgeting. It is amazing and I would highly recommend it. I've even written a post about it before: [https://corrin-lakeland.squarespace.com/personal/2013/9/you-need-a-budget](/personal/2013/9/you-need-a-budget/)
 
 **What makes YNAB different is that it is much more than software. It provides a full budgeting framework that helps you make decisions. Every time you're thinking about whether to buy something you check your budget and decide if that's how you want to spend your money. This is incredibly empowering - the budget swaps from nagging you about what you did wrong to a tool that helps you say yes.**
 

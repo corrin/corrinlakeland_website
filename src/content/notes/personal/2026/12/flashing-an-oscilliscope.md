@@ -1,6 +1,6 @@
 ---
 title: "flashing an oscilliscope"
-date: 2026-12-16
+date: 2026-12-16T12:00:00Z
 ---
 
 ## Getting a sine wave out of a FNIRSI 2C53P

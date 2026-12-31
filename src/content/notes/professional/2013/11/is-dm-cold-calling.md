@@ -1,6 +1,6 @@
 ---
 title: "Is DM cold-calling?"
-date: 2013-11-29
+date: 2013-11-29T13:00:00Z
 ---
 
 Don Marti replied to my post in favour of direct marketing. I still disagree with him but I can see where he's coming from.

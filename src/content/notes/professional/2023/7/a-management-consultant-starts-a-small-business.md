@@ -25,7 +25,7 @@ Staff were the hard half. You can run without a sterilisation nurse up to a poin
 
 So a practice doesn’t grow smoothly. There are sizes that work, and gaps between them where you’re busier and poorer.
 
-![Bar chart of planned net profit: −$70k, $43k, $95k, $5k, then $45k in years one to five. Year four, when we hire, is highlighted.](./exhibit-1-planned-profit.png)
+![Bar chart of planned profit by year: minus 70, 43, 95, 5 and 45 thousand dollars](./exhibit-1-planned-profit.png)
 
 Exhibit 1. In year four, revenue grows 15% and profit falls 95%.
 
@@ -43,7 +43,7 @@ Five days later I withdrew it. She wanted to look after the same people for year
 
 So we started again with the practice she wanted, and went looking for where it belonged. That’s a job for a Huff model, the kind retailers use to choose sites. For each household, it asks how likely they are to pick you over everyone else they could go to.
 
-![Map of modelled household choice around our site and two competitors. The strongest area is Red Hills, where houses were planned but almost nobody lived.](./exhibit-2-huff-map.png)
+![Map of north-west Auckland shaded by the chance a household would choose our site](./exhibit-2-huff-map.png)
 
 Exhibit 2. Our strongest territory was land almost nobody lived on yet.
 
@@ -73,7 +73,7 @@ New patients were turning up one a day, as planned. What I’d got wrong was And
 
 I got the population wrong too. In 2023 there were still fewer than 20,000 people in Massey, the suburb around us. Much of the growth had gone to Hobsonville, a couple of suburbs over.
 
-![Line chart of residents, 2013 to 2023. Massey was planned to reach 32,000 but reached 19,851. Hobsonville grew from 1,590 to 12,360.](./exhibit-3-population.png)
+![Line chart of population in Massey and Hobsonville against the plan](./exhibit-3-population.png)
 
 Exhibit 3. The growth was real. I had it in the wrong place.
 
@@ -81,7 +81,7 @@ Then some of the numbers went the other way. By year four Andrea was booked out 
 
 In year five I’d forecast \$736,000. We did \$752,000.
 
-![Bar chart of revenue in $000, forecast against actual: 255 and 127, 412 and 314, 505 and 413, 580 and 486, 736 and 752 in years one to five.](./exhibit-4-forecast-v-actual.png)
+![Bar chart comparing forecast and actual revenue over five years](./exhibit-4-forecast-v-actual.png)
 
 Exhibit 4. Four years under, then 2% over.
 

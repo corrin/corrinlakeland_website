@@ -1,0 +1,53 @@
+---
+import Base from '../layouts/Base.astro';
+import { formatMonth, getNotes, monthPath, SECTION_TITLES, type Section } from '../lib/site';
+
+interface Props {
+  section: Section;
+  title?: string;
+  description?: string;
+  image?: string;
+}
+const { section, title = SECTION_TITLES[section], description, image } = Astro.props;
+const months = Map.groupBy(await getNotes(section), (note) => monthPath(note.data.date));
+---
+
+<Base title={title} description={description} image={image}>
+  <div
+    class:list={[
+      'mx-auto px-5 pt-14 sm:px-8',
+      section === 'personal' ? 'grid max-w-6xl gap-x-16 gap-y-16 lg:grid-cols-[1fr_15rem]' : 'max-w-3xl',
+    ]}
+  >
+    <div class="min-w-0"><slot /></div>
+    {
+      section === 'personal' && (
+        <aside class="h-fit space-y-6 rounded-2xl bg-wash p-6 text-[0.95rem]">
+          <h2 class="text-lg font-bold">Sidebar</h2>
+          <p>This is where I talk about things that I find interesting and think might be of interest to other people.</p>
+          <p class="font-semibold">
+            It's a mix of random technical stuff I found hard to work out, observations from life and similar.
+          </p>
+          <h2 class="text-lg font-bold">Archives</h2>
+          <ul class="space-y-1.5">
+            {[...months].map(([path, notes]) => (
+              <li>
+                <a class="text-link hover:underline" href={`/personal/${path}/`}>{formatMonth(notes[0].data.date)}</a>
+              </li>
+            ))}
+          </ul>
+          <h2 class="text-lg font-bold">search</h2>
+          <form action="/search/" role="search">
+            <input
+              class="w-full rounded-full border border-rule bg-paper px-4 py-2"
+              type="search"
+              name="q"
+              placeholder="Search"
+              aria-label="Search"
+            />
+          </form>
+        </aside>
+      )
+    }
+  </div>
+</Base>

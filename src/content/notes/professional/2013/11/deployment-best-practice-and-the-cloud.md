@@ -1,6 +1,6 @@
 ---
 title: "Deployment best practice and the cloud"
-date: 2013-11-29
+date: 2013-11-29T14:00:00Z
 ---
 
 I have now worked for a number of years in cloud environments and in traditional environments. But something I just noticed is how much easier the cloud makes it to implement best practice in development, testing and UAT. Let me give some examples:

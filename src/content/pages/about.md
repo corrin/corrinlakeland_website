@@ -2,22 +2,20 @@
 title: "About"
 ---
 
-![Corrin Lakeland](./corrin-lowres.png)
+<div class="brief">
 
-**IN BRIEF**
+![corrin-lowres.png](./corrin-lowres.png)
 
-**Name:** Corrin Lakeland
-
-**Location:** Auckland, New Zealand
-
-**Email:** <lakeland@acm.org>
-
-**Job:** Technical Manager
-
-**Speciality:** Data-based insight\
-Profiling and Data Visualisation
-
-**Phone:** +64 21 467784
+<div>
+<p><strong>IN BRIEF</strong></p>
+<p><span>name</span> <span>Corrin Lakeland</span></p>
+<p><span>location</span> <span>Auckland, New Zealand</span></p>
+<p><span>Email</span> <span><a href="mailto:lakeland@acm.org">lakeland@acm.org</a></span></p>
+<p><span>job</span> <span>Technical Manager</span></p>
+<p><span>Speciality</span> <span>Data-based insight<br>Profiling and Data Visualisation</span></p>
+<p><span>Phone</span> <span>+64 21 467784</span></p>
+</div>
+</div>
 
 Hello.
 

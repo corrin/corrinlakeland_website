@@ -1,16 +1,13 @@
 ---
+import { getEntry, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import NoteList from '../components/NoteList.astro';
-import { getNotes } from '../lib/site';
 
-const intro =
-  'This site contains information about my life, both personally and professionally. I use it to jot down my thoughts in order to get them in order, and also as a way of seeing if other people feel the same way I do on various topics from playing go to text analytics.';
-const recent = (await getNotes()).slice(0, 8);
+const { Content } = await render((await getEntry('pages', 'about'))!);
 ---
 
-<Base description={intro}>
-  <h1 class="sr-only">Corrin Lakeland</h1>
-  <p class="max-w-prose text-lg leading-relaxed">{intro}</p>
-  <h2 class="mt-12 mb-6 text-2xl font-semibold">Recent notes</h2>
-  <NoteList notes={recent} />
+<Base>
+  <div class="mx-auto max-w-3xl px-5 pt-14 sm:px-8">
+    <h1 class="sr-only">About</h1>
+    <div class="prose prose-lg prose-site max-w-none"><Content /></div>
+  </div>
 </Base>

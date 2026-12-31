@@ -1,6 +1,6 @@
 ---
 title: "CME Connect"
-date: 2016-11-28
+date: 2016-11-28T14:00:00Z
 ---
 
 I've been involved for a long time with using data to making marketing relevant. About three years ago I co-founded a startup which helps companies to build their in-house marketing capability. The company is called CME Connect and you can read more about it at [http://www.cmeconnect.com](http://www.cmeconnect.com/). In this post I'd like to talk about why I made this decision and why I decided to concentrate on improving in-house marketing capabilities.

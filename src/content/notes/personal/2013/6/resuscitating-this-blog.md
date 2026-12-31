@@ -1,6 +1,6 @@
 ---
 title: "Resuscitating this blog"
-date: 2013-06-25
+date: 2013-06-25T14:00:00Z
 ---
 
 This is the first post in about a year. That's mainly because for that is I've been unbelievably busy since moving to Auckland with a more demanding job, a much longer commute and a baby at home. The other reason is that the software I had been using - iWeb - only runs on my home computer and has been discontinued by Apple.

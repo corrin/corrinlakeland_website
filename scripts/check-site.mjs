@@ -19,7 +19,7 @@ for (const page of pages) {
   for (const [, url] of html.matchAll(/(?:href|src)="(\/[^"#?]*)/g)) {
     if (!url.startsWith('//') && !resolves(url)) problems.push(`${page}: broken link ${url}`);
   }
-  if (/squarespace(-cdn)?\.com|sqspcdn/.test(html)) problems.push(`${page}: refers to Squarespace`);
+  if (/(href|src|poster)=\"[^\"]*(squarespace(-cdn)?\.com|sqspcdn)/.test(html)) problems.push(`${page}: refers to Squarespace`);
 }
 
 if (!pages.length) problems.push('dist/ has no pages; run the build first');

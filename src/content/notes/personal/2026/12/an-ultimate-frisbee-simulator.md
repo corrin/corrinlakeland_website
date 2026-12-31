@@ -6,7 +6,7 @@ image: ./an-ultimate-frisbee-simulator/42-real-and-simulated-catch.png
 
 <figure>
 
-![Side by side: a player in white jumping for a two-handed catch in the broadcast, and a simulated player in the same pose with the disc circled.](./an-ultimate-frisbee-simulator/42-real-and-simulated-catch.png)
+![](./an-ultimate-frisbee-simulator/42-real-and-simulated-catch.png)
 
 <figcaption>Oakland Spiders vs Salt Lake Shred, and my simulation of the same moment. Footage from UFATrack / OpenSTARLab.</figcaption>
 </figure>
@@ -17,7 +17,7 @@ Let's say I complete 95% of my passes. 0.95^n = 0.5, so n is about 13.5. If it's
 
 <figure>
 
-![Four people playing ultimate in an indoor gym. One has the disc, and one at the back has an arm straight up.](./an-ultimate-frisbee-simulator/calling-for-it-2021.jpg)
+![](./an-ultimate-frisbee-simulator/calling-for-it-2021.jpg)
 
 <figcaption>July 2021. That's me at the back with my arm up, calling for the long one.</figcaption>
 </figure>
@@ -30,7 +30,7 @@ I'm also a shit athlete. I'm too old and I wasn't particularly coordinated when 
 
 <figure>
 
-![Lunging on a beach with both hands out to catch a disc.](./an-ultimate-frisbee-simulator/beach-catch-2021.jpg)
+![](./an-ultimate-frisbee-simulator/beach-catch-2021.jpg)
 
 <figcaption>Me, April 2021.</figcaption>
 </figure>
@@ -45,7 +45,7 @@ I first tried in September 2021, during lockdown. I'd read about ML-Agents, whic
 
 <figure>
 
-![A boy in a green shirt and black hat on a sand court, winding up to throw a disc.](./an-ultimate-frisbee-simulator/son-throwing.jpg)
+![](./an-ultimate-frisbee-simulator/son-throwing.jpg)
 
 <figcaption>My son, June 2019.</figcaption>
 </figure>
@@ -56,7 +56,7 @@ He taught me Unity, and we read papers on arXiv together to work out how a disc 
 
 <figure>
 
-![The Unity editor showing blue and gold players on a pitch, with the physics settings for the disc on the right.](./an-ultimate-frisbee-simulator/unity-editor-disc.jpg)
+![](./an-ultimate-frisbee-simulator/unity-editor-disc.jpg)
 
 <figcaption>The disc in Unity.</figcaption>
 </figure>
@@ -90,7 +90,7 @@ After that it was incredibly quick. At 2:01pm I asked for a real game replayed i
 
 <figure>
 
-![A match replay screen for Oakland Spiders vs Salt Lake Shred, with numbered dots for players on a pitch and a list of 20 tracked sequences.](./an-ultimate-frisbee-simulator/01-first-replay-ui.png)
+![](./an-ultimate-frisbee-simulator/01-first-replay-ui.png)
 
 <figcaption>The replay, eight minutes after I asked for it.</figcaption>
 </figure>
@@ -128,7 +128,7 @@ Nearly two days in I asked how the milestones were going, and it was two out of 
 
 <figure>
 
-![A milestone board titled “Can we reconstruct a recorded play?”, with 2 of 30 complete.](./an-ultimate-frisbee-simulator/40-board-2-of-30.png)
+![](./an-ultimate-frisbee-simulator/40-board-2-of-30.png)
 
 <figcaption>The board that morning.</figcaption>
 </figure>
@@ -153,7 +153,7 @@ What really bugged me was two players running hard, side by side. It looked comp
 
 <figure>
 
-![The recording beside the simulation two seconds in. Player O10 is 9.34 m off the recorded track.](./an-ultimate-frisbee-simulator/21-film-vs-sim-9m-miss.png)
+![](./an-ultimate-frisbee-simulator/21-film-vs-sim-9m-miss.png)
 
 <figcaption>The disc is in the yellow circle. Real game on the left, simulation on the right.</figcaption>
 </figure>
@@ -162,7 +162,7 @@ It had been making fix after fix, and most of them moved things a few centimetre
 
 <figure>
 
-![Simulated players from above. A dashed line curves away to the right while O10 runs straight on, finishing 9.34 m from where the real player did.](./an-ultimate-frisbee-simulator/22-O10-misses-by-9.34m.png)
+![](./an-ultimate-frisbee-simulator/22-O10-misses-by-9.34m.png)
 
 <figcaption>The dashed line is where the receiver really ran. In the simulation he just keeps going towards the sideline.</figcaption>
 </figure>
@@ -175,7 +175,7 @@ The hard bit turned out to be finding the disc in the first place, because one c
 
 <figure>
 
-![Two camera views of one throw with the recorded and simulated discs circled almost on top of each other, and a chart of height above the turf.](./an-ultimate-frisbee-simulator/30-two-cameras-one-throw.png)
+![](./an-ultimate-frisbee-simulator/30-two-cameras-one-throw.png)
 
 <figcaption>The same throw from two cameras. White is the real disc and yellow is the simulated one.</figcaption>
 </figure>
@@ -195,7 +195,7 @@ The disc flies almost exactly like the real disc, and the players run roughly li
 
 <figure>
 
-![Two bar charts by hour, 27 to 31 December. Tokens rise to a steady 50 to 60 million an hour after 6pm on the 29th, while prompts drop to almost none.](./an-ultimate-frisbee-simulator/ch7-tokens-and-prompts.png)
+![](./an-ultimate-frisbee-simulator/ch7-tokens-and-prompts.png)
 
 <figcaption>Tokens Codex used each hour, and how many times I said something.</figcaption>
 </figure>
@@ -206,7 +206,7 @@ One of the three was about catching. It had spent hours going through the video 
 
 <figure>
 
-![A simulated player reaching up to the disc, seen from the side and from above. The fingers overlap the rim.](./an-ultimate-frisbee-simulator/36b-how-close-are-the-fingers.png)
+![](./an-ultimate-frisbee-simulator/36b-how-close-are-the-fingers.png)
 
 <figcaption>The simulated hands, just as they get to the disc.</figcaption>
 </figure>
@@ -219,7 +219,7 @@ I couldn't have tackled any of this without people giving their work away. In 20
 
 <figure>
 
-![All 14 simulated players labelled on the pitch, with a list of each player’s speed.](./an-ultimate-frisbee-simulator/37a-the-other-thirteen.png)
+![](./an-ultimate-frisbee-simulator/37a-the-other-thirteen.png)
 
 <figcaption>All 14 players from above.</figcaption>
 </figure>
@@ -228,7 +228,7 @@ The disc comes from Sara Ann Hummel's 2003 masters thesis, which Tom McClintock 
 
 <figure>
 
-![Match footage with two predicted disc paths drawn over it, and a height chart where one model drops much sooner than the other.](./an-ultimate-frisbee-simulator/24b-two-flights-4.31m-apart.png)
+![](./an-ultimate-frisbee-simulator/24b-two-flights-4.31m-apart.png)
 
 <figcaption>The same throw in two of the flight models. They finish 4.31 metres apart.</figcaption>
 </figure>
@@ -241,7 +241,7 @@ I don't know. The goal was to develop new ultimate strategies, and I haven't dev
 
 <figure>
 
-![Close-up of a simulated player with both hands at the rim of the disc, paused at contact.](./an-ultimate-frisbee-simulator/39-where-the-replay-stops.png)
+![](./an-ultimate-frisbee-simulator/39-where-the-replay-stops.png)
 
 <figcaption>This is as close as it's got to a catch.</figcaption>
 </figure>

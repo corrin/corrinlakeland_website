@@ -2,7 +2,20 @@
 import Base from '../layouts/Base.astro';
 ---
 
-<Base title="Page not found">
-  <h1 class="mb-4 text-3xl font-semibold">Page not found</h1>
-  <p>There is nothing at this address. Try the <a class="text-link underline" href="/">home page</a>.</p>
+<Base>
+  <div class="mx-auto max-w-3xl px-5 pt-14 sm:px-8">
+    <div class="prose prose-lg prose-site">
+      <p>We couldn't find the page you were looking for. This is either because:</p>
+      <ul>
+        <li>
+          There is an error in the URL entered into your web browser. Please check the URL and try again.
+        </li>
+        <li>The page you are looking for has been moved or deleted.</li>
+      </ul>
+      <p>
+        You can return to our homepage by <a href="/">clicking here</a>, or you can try searching for the content you are
+        seeking by <a href="/search/">clicking here</a>.
+      </p>
+    </div>
+  </div>
 </Base>

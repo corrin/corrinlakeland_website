@@ -1,6 +1,6 @@
 ---
 title: "Making Brandy v2.0"
-date: 2022-02-19
+date: 2022-02-19T13:00:00Z
 ---
 
 My last post on brandy was made just over five years ago. Today I brushed off the still and tried to use it again.

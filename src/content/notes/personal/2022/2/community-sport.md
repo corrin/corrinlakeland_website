@@ -1,6 +1,6 @@
 ---
 title: "Community Sport"
-date: 2022-02-19
+date: 2022-02-19T12:00:00Z
 ---
 
 I played sport as a kid just like most people did, but gave it up when I went to uni where I picked up Go. I was never a natural at sport - really sucking for the first few years and only being mediocre after I got a bit of experience.

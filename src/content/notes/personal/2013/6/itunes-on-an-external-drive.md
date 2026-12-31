@@ -1,6 +1,6 @@
 ---
 title: "ITUNES ON AN EXTERNAL DRIVE"
-date: 2013-06-25
+date: 2013-06-25T13:00:00Z
 ---
 
 I had hoped to never mention IT on this site, but I’ve run iTunes on an external drive for a number of years with numerous problems and got frustrated by how little help I could find on the internet. Being a firm believe that complaining without fixing an issue is just whining, I thought I’d post my tips and tricks below.

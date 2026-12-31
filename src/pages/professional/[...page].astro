@@ -1,0 +1,11 @@
+---
+import type { GetStaticPaths } from 'astro';
+import NotesPage from '../../components/NotesPage.astro';
+import { getNotes } from '../../lib/site';
+
+export const getStaticPaths = (async ({ paginate }) =>
+  paginate(await getNotes('professional'), { pageSize: 20 })) satisfies GetStaticPaths;
+const { page } = Astro.props;
+---
+
+<NotesPage section="professional" notes={page.data} newer={page.url.prev} older={page.url.next} />

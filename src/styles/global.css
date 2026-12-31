@@ -2,27 +2,20 @@
 @plugin "@tailwindcss/typography";
 
 @theme {
-  --font-serif: "Literata Variable", Georgia, serif;
-  --color-paper: #fdfdfb;
-  --color-ink: #24261f;
-  --color-muted: #66695c;
-  --color-rule: #dcddd2;
+  --font-sans: "Hanken Grotesk Variable", system-ui, sans-serif;
+  --color-paper: #fbfaf5;
+  --color-wash: #efede1;
+  --color-ink: #17180f;
+  --color-muted: #5f6253;
+  --color-rule: #e2e1d6;
   --color-link: #5a6320;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-paper: #191b16;
-    --color-ink: #e4e5dc;
-    --color-muted: #a2a596;
-    --color-rule: #3a3d32;
-    --color-link: #c3cc86;
-  }
+  --color-khaki: #c4bd8f;
 }
 
 @layer base {
-  :root {
-    color-scheme: light dark;
+  body {
+    background-image: url("../assets/paper.png");
+    background-size: 600px;
   }
   :focus-visible {
     outline: 2px solid var(--color-link);
@@ -45,14 +38,36 @@
   overflow-wrap: break-word;
 }
 
-/* Charts are transparent PNGs drawn in dark text. */
-.prose img {
-  background: white;
-}
-
 .prose figure img {
   margin-block: 0;
 }
 .prose figure > p {
   margin-block: 0;
+}
+
+.brief {
+  display: grid;
+  gap: 2.5rem;
+  margin-bottom: 3rem;
+}
+.brief > p:first-child,
+.brief img {
+  margin: 0;
+}
+.brief img {
+  border-radius: 1rem;
+}
+.brief div p {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr;
+  margin-block: 0.5rem;
+}
+.brief span:first-child {
+  color: var(--color-muted);
+}
+@media (width >= 40rem) {
+  .brief {
+    grid-template-columns: 15rem 1fr;
+    align-items: center;
+  }
 }

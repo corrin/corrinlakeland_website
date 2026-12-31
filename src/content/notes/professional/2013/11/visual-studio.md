@@ -1,6 +1,6 @@
 ---
 title: "Visual Studio"
-date: 2013-11-29
+date: 2013-11-29T12:00:00Z
 ---
 
 I've always preferred a minimalist approach to coding. While I transitioned with most people to using an IDE in the early 90s. I soon transitioned back again. I found that when I was writing code I didn't want distractions and invariably both the editor and the build program integrated with IDEs were vastly inferior to those available in specialist tools.

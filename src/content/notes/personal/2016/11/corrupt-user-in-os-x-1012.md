@@ -1,6 +1,6 @@
 ---
 title: "Corrupt User in OS X 10.12"
-date: 2016-11-28
+date: 2016-11-28T12:00:00Z
 ---
 
 I recently had my user account stop working properly. Every time I logged in it would try to reset my login keychain; it repeatedly said 'the application '; I could not launch simple apps like Calculator and lots of other weirdness (e.g. my login did not have a fast user switcher).

@@ -1,9 +1,14 @@
 import { getCollection } from 'astro:content';
 
-export const SITE_TITLE = 'Corrin Lakeland';
-export const SITE_DESCRIPTION = 'My notes and shared files';
+export const SITE_TITLE = "Corrin's Website";
+export const SITE_TAGLINE = 'My notes and shared files';
+export const SITE_DESCRIPTION = "Corrin Lakeland's personal and professional blogs";
 
 export type Section = 'personal' | 'professional';
+export const SECTION_TITLES: Record<Section, string> = {
+  personal: 'Personal Notes',
+  professional: 'Professional Notes',
+};
 
 /** Newest first. Omit the section to get both. */
 export async function getNotes(section?: Section) {
@@ -11,6 +16,9 @@ export async function getNotes(section?: Section) {
   return notes.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf() || a.id.localeCompare(b.id));
 }
 
-// Frontmatter dates have no time and parse as midnight UTC.
+// Frontmatter dates without a time parse as midnight UTC.
 export const formatDate = (date: Date) =>
-  date.toLocaleDateString('en-NZ', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  date.toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+export const formatMonth = (date: Date) =>
+  date.toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+export const monthPath = (date: Date) => `${date.getUTCFullYear()}/${date.getUTCMonth() + 1}`;

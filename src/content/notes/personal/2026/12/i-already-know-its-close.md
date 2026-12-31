@@ -1,6 +1,6 @@
 ---
 title: "Calculating rather than estimating in go"
-date: 2026-12-16
+date: 2026-12-16T13:00:00Z
 ---
 
 At my best I was a 3 dan at Go. I can look at a board part way through a game and tell you the score to within half a dozen points.

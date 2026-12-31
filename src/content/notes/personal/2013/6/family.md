@@ -1,6 +1,6 @@
 ---
 title: "FAMILY"
-date: 2013-06-25
+date: 2013-06-25T12:00:00Z
 ---
 
 It occurred to me that I have nothing on this site about my family. This isn’t entirely coincidental, the site is intended to contain information which is of interest to others. However, the state before this post seemed to be omitting a large chunk of my life.

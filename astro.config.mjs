@@ -1,5 +1,6 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import { satteri } from '@astrojs/markdown-satteri';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 
@@ -9,10 +10,10 @@ export default defineConfig({
   trailingSlash: 'always',
   integrations: [sitemap()],
   redirects: {
-    '/home': '/',
-    '/photos': '/',
-    '/gallery': '/',
+    '/photos': '/gallery',
   },
+  // Notes keep their quotes, dashes and dots exactly as typed.
+  markdown: { processor: satteri({ features: { smartPunctuation: false } }) },
   vite: {
     plugins: [tailwindcss()],
   },

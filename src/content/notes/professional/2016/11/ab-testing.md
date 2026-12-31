@@ -1,6 +1,6 @@
 ---
 title: "AB Testing"
-date: 2016-11-28
+date: 2016-11-28T12:00:00Z
 ---
 
 One of the most common tasks in marketing analytics (after post-campaign analytics) is determining which variation of a campaign was most effective. Small tweaks to your subject line will increase your open rate, and small tweaks to your content will increase your CTR and eventual conversion rate.

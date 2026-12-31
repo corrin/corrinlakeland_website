@@ -1,6 +1,6 @@
 ---
 title: "Email Frequency"
-date: 2016-11-28
+date: 2016-11-28T13:00:00Z
 ---
 
 How often should you email your email subscribers? Every month? Every week? Every day? Every hour? The traditional answer to this question is that you should define email frequency rules that your company strictly enforces.

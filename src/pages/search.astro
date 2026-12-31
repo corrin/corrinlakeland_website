@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base>
+  <div class="mx-auto max-w-3xl px-5 pt-14 sm:px-8">
+    <h1 class="sr-only">search</h1>
+    <form role="search">
+      <input
+        id="q"
+        class="w-full rounded-full border border-rule px-5 py-3 text-lg"
+        type="search"
+        name="q"
+        placeholder="Search"
+        aria-label="Search"
+      />
+    </form>
+    <ul id="results" class="mt-10 space-y-8" aria-live="polite"></ul>
+  </div>
+</Base>
+
+<script>
+  const input = document.querySelector<HTMLInputElement>('#q')!;
+  const query = new URLSearchParams(location.search).get('q')?.trim() ?? '';
+  input.value = query;
+
+  if (query) {
+    // Relative, so it also works from the github.io subfolder.
+    const entries: { url: string; title: string; text: string }[] = await (await fetch('../search.json')).json();
+    const words = query.toLowerCase().split(/\s+/);
+    const results = entries
+      .filter(({ title, text }) => words.every((word) => `${title} ${text}`.toLowerCase().includes(word)))
+      .map(({ url, title, text }) => {
+        const at = Math.max(0, text.toLowerCase().indexOf(words[0]) - 80);
+        const item = document.createElement('li');
+        const link = Object.assign(document.createElement('a'), { href: `../${url}`, textContent: title });
+        link.className = 'text-xl font-semibold text-link hover:underline';
+        const extract = document.createElement('p');
+        extract.className = 'mt-1 text-muted';
+        extract.textContent = `${at ? '…' : ''}${text.slice(at, at + 220)}${at + 220 < text.length ? '…' : ''}`;
+        item.append(link, extract);
+        return item;
+      });
+    document.querySelector('#results')!.replaceChildren(...results);
+  }
+</script>

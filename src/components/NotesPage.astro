@@ -1,0 +1,27 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import type { Section } from '../lib/site';
+import Note from './Note.astro';
+import NotesLayout from './NotesLayout.astro';
+
+interface Props {
+  section: Section;
+  notes: CollectionEntry<'notes'>[];
+  newer?: string;
+  older?: string;
+}
+const { section, notes, newer, older } = Astro.props;
+const withSlash = (url: string) => url.replace(/\/?$/, '/');
+---
+
+<NotesLayout section={section}>
+  <div class="space-y-20">{notes.map((note) => <Note note={note} linked />)}</div>
+  {
+    (newer || older) && (
+      <nav aria-label="Pages" class="mt-16 flex justify-between border-t border-rule pt-6 font-semibold text-link">
+        {newer && <a class="hover:underline" href={withSlash(newer)}>← Newer Posts</a>}
+        {older && <a class="ml-auto hover:underline" href={withSlash(older)}>Older Posts →</a>}
+      </nav>
+    )
+  }
+</NotesLayout>
